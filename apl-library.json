@@ -1,20 +1,20 @@
 {
-  "name": "fastapi_poe",
-  "package": "fastapi_poe",
-  "version": "1.0.0",
-  "title": "مكتبة fastapi_poe — مكتبة fastapi_poe للغة APL للغة APL",
-  "description": "مكتبة fastapi_poe للغة APL. كلمات عربية للغة APL تلف حزمة fastapi_poe.",
-  "entry": "fastapi_poe_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "fastapi_poe"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "fastapi_poe"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-fastapi_poe"
+ "name": "fastapi_poe",
+ "package": "fastapi_poe",
+ "version": "1.0.0",
+ "title": "مكتبة fastapi_poe للغة APL",
+ "description": "مكتبة fastapi_poe للغة APL. كلمات عربية للغة APL تلف حزمة fastapi_poe.",
+ "entry": "fastapi_poe_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "fastapi_poe"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "fastapi_poe"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-fastapi_poe"
 }
