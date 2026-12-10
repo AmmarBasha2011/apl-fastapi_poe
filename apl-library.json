@@ -3,7 +3,7 @@
  "package": "fastapi_poe",
  "version": "1.0.0",
  "title": "مكتبة fastapi_poe للغة APL",
- "description": "مكتبة fastapi_poe للغة APL. كلمات عربية للغة APL تلف حزمة fastapi_poe.",
+ "description": "بناء بوتات Poe على FastAPI بأسماء عربية: التفويض بالتكلفة وإدراج المرفقات.",
  "entry": "fastapi_poe_funcs.py",
  "license": "PSF-2.0",
  "python": ">=3.9",
